@@ -1,7 +1,11 @@
 import { msg, useMessages } from "gt-react";
 import { useAtomValue } from "@effect/atom-react";
 import { connectionErrorText } from "@t3tools/client-runtime/connection";
-import { cliReleaseChannelOf, desktopUpdateChannelOf } from "@t3tools/shared/cliRelease";
+import {
+  cliReleaseChannelOf,
+  desktopUpdateChannelOf,
+  upstreamReleaseVersion,
+} from "@t3tools/shared/cliRelease";
 import * as AsyncResult from "effect/reactivity/AsyncResult";
 import { Atom } from "effect/reactivity";
 
@@ -94,7 +98,7 @@ export function useUpdateEverything(
       : noRegistryLookupAtom,
   );
   const targetVersion = resolveFleetTargetVersion(
-    localUpdateVersion ?? APP_VERSION,
+    upstreamReleaseVersion(localUpdateVersion ?? APP_VERSION),
     AsyncResult.isSuccess(registry) ? (registry.value?.version ?? null) : null,
   );
   const { targets: servers, skipped } = channelSwitch
