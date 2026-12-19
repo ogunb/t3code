@@ -73,7 +73,8 @@ function lockSwipeAxis(
       (node) =>
         node instanceof Element &&
         node.matches(
-          '[role="dialog"], [role="alertdialog"], [data-preview-panel-mode], [data-preview-viewport], [data-server-browser-surface]',
+          // The sidebar's profile bar turns horizontal swipes over the sidebar into profile switches.
+          '[role="dialog"], [role="alertdialog"], [data-preview-panel-mode], [data-preview-viewport], [data-server-browser-surface], [data-slot="sidebar"]:has([data-sidebar-profile-bar])',
         ),
     )
   ) {
