@@ -23463,13 +23463,5 @@
   "db7510b9fd01d062": "Overrides",
   "4b0d04596075e4c8": "Every repository uses the default account. Add an override to use another login for one owner or repository.",
   "1c62629150f90c20": "All of this owner's repositories",
-  "d474542c17ada902": "Add override",
-  "6a35cece5f412341": ["No projects in ", ["profile"], " yet"],
-  "64ae075b900c347b": "Right-click its icon below to add some",
-  "0a39a2f3a59e789d": "Double-click or right-click to edit",
-  "536f22b18be19223": [["count"], " need you"],
-  "970b485c0df86bbd": "Profile name",
-  "08743794f3ed21ca": "Profile color",
-  "4fa6fc3f5dc00dd9": "Projects (none yet)",
-  "dda0b75fc5854fda": "Delete"
+  "d474542c17ada902": "Add override"
 }

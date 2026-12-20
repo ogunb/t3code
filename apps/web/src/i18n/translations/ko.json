@@ -22516,13 +22516,5 @@
   "db7510b9fd01d062": "재정의",
   "4b0d04596075e4c8": "모든 저장소가 기본 계정을 사용합니다. 소유자나 저장소별로 다른 로그인을 사용하려면 재정의를 추가하세요.",
   "1c62629150f90c20": "이 소유자의 모든 저장소",
-  "d474542c17ada902": "재정의 추가",
-  "6a35cece5f412341": ["No projects in ", ["profile"], " yet"],
-  "64ae075b900c347b": "Right-click its icon below to add some",
-  "0a39a2f3a59e789d": "Double-click or right-click to edit",
-  "536f22b18be19223": [["count"], " need you"],
-  "970b485c0df86bbd": "Profile name",
-  "08743794f3ed21ca": "Profile color",
-  "4fa6fc3f5dc00dd9": "Projects (none yet)",
-  "dda0b75fc5854fda": "Delete"
+  "d474542c17ada902": "재정의 추가"
 }

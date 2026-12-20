@@ -23771,13 +23771,5 @@
   "db7510b9fd01d062": "Anulaciones",
   "4b0d04596075e4c8": "Todos los repositorios usan la cuenta predeterminada. Añade una anulación para usar otro inicio de sesión en un propietario o repositorio.",
   "1c62629150f90c20": "Todos los repositorios de este propietario",
-  "d474542c17ada902": "Añadir anulación",
-  "6a35cece5f412341": ["No projects in ", ["profile"], " yet"],
-  "64ae075b900c347b": "Right-click its icon below to add some",
-  "0a39a2f3a59e789d": "Double-click or right-click to edit",
-  "536f22b18be19223": [["count"], " need you"],
-  "970b485c0df86bbd": "Profile name",
-  "08743794f3ed21ca": "Profile color",
-  "4fa6fc3f5dc00dd9": "Projects (none yet)",
-  "dda0b75fc5854fda": "Delete"
+  "d474542c17ada902": "Añadir anulación"
 }
